@@ -141,6 +141,18 @@
     ]
   },
   {
+    "name": "ShortSafe",
+    "url": "https://jwrkh0943-ctrl.github.io/shortsafe/",
+    "description": "Overlays the YouTube Shorts, TikTok, Reels and Naver Clip interface margins on your own 9:16 frame so you can see what each app covers.",
+    "category": "video",
+    "freeNote": "Free plan: all four platform overlays, editable margins, a hook and caption fit check, and a transparent 1080x1920 PNG export, with no sign-up and no upload; a $15 short-form production kit is sold separately",
+    "tags": [
+      "short-form",
+      "safe-zone",
+      "vertical-video"
+    ]
+  },
+  {
     "name": "Audacity",
     "url": "https://www.audacityteam.org",
     "description": "Record and edit audio: trim, clean up, mix and add effects.",
