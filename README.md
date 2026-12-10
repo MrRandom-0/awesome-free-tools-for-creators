@@ -2,7 +2,7 @@
 
 A curated list of genuinely free tools for people who make things — video, audio, design, writing, marketing and more. Every tool here has a usable free tier you can keep using. No trials that expire, no "free" plans that are just demos.
 
-[![Entries](https://img.shields.io/badge/tools-99-brightgreen)](tools.json) [![License: MIT](https://img.shields.io/badge/licence-MIT-yellow.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Entries](https://img.shields.io/badge/tools-100-brightgreen)](tools.json) [![License: MIT](https://img.shields.io/badge/licence-MIT-yellow.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **How this list stays honest**
 
@@ -13,7 +13,7 @@ A curated list of genuinely free tools for people who make things — video, aud
 
 **Browse it as a website:** [mrrandom-0.github.io/awesome-free-tools-for-creators](https://mrrandom-0.github.io/awesome-free-tools-for-creators/) — search, sort and filter the whole list live, star your favourites, and share a link to any view.
 
-**The companion website** — search, sort and filter all 99 tools live, with favourites saved on your device:
+**The companion website** — search, sort and filter all 100 tools live, with favourites saved on your device:
 
 ![Awesome Free Tools website — light theme](docs/screenshots/site-light.png)
 
@@ -23,7 +23,7 @@ A curated list of genuinely free tools for people who make things — video, aud
 
 - [Video & Animation](#video-animation) (12)
 - [Audio & Music](#audio-music) (8)
-- [Design & Images](#design-images) (12)
+- [Design & Images](#design-images) (13)
 - [Writing & Blogging](#writing-blogging) (10)
 - [SEO & Marketing](#seo-marketing) (12)
 - [Social Media](#social-media) (10)
@@ -73,6 +73,7 @@ Thumbnails, graphics, logos, photo editing and illustrations.
 - [Coolors](https://coolors.co) — Generate and explore colour palettes for your brand and designs. _Free: Free tier available._
 - [Excalidraw](https://excalidraw.com) — Sketch-style whiteboard for diagrams, wireframes and quick explainers. _Free: Free to use in the browser; open source._
 - [Figma](https://www.figma.com) — Design interfaces and graphics collaboratively in the browser. _Free: Free Starter plan: 3 shared design files and unlimited personal drafts._
+- [FotoApta Creative Studio](https://fotoapta.com/en/creative-portraits/) — Crop portraits for profiles or posts and adjust their color or monochrome tones in your browser. _Free: Free plan: Local crops and color edits with JPG export, no account or photo upload. AI headshots are a separate paid product.._
 - [GIMP](https://www.gimp.org) — Full photo editor and design tool for retouching, compositing and graphics. _Free: Free and open source._
 - [Inkscape](https://inkscape.org) — Vector graphics editor for logos, icons and illustrations (SVG). _Free: Free and open source._
 - [Krita](https://krita.org) — Digital painting app made for illustrators, comics and concept art. _Free: Free and open source._

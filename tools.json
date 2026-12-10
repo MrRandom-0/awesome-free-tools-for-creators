@@ -168,6 +168,18 @@
     "tags": ["templates", "social-graphics", "beginner"]
   },
   {
+    "name": "FotoApta Creative Studio",
+    "url": "https://fotoapta.com/en/creative-portraits/",
+    "description": "Crop portraits for profiles or posts and adjust their color or monochrome tones in your browser.",
+    "category": "design",
+    "freeNote": "Free plan: Local crops and color edits with JPG export, no account or photo upload. AI headshots are a separate paid product.",
+    "tags": [
+      "photo",
+      "portraits",
+      "local"
+    ]
+  },
+  {
     "name": "Photopea",
     "url": "https://www.photopea.com",
     "description": "Photoshop-style editor in the browser that opens PSD, AI and Sketch files.",
