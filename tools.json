@@ -790,5 +790,13 @@
     "category": "learning",
     "freeNote": "Completely free",
     "tags": ["ebooks", "reading"]
+  },
+  {
+    "name": "MuseTool",
+    "url": "https://musetool.online",
+    "description": "1,055 free browser-based tools, including calculators, converters, SEO, image and text utilities.",
+    "category": "productivity",
+    "freeNote": "Free to use in the browser with no signup",
+    "tags": ["calculators", "converters", "seo", "utilities"]
   }
 ]
