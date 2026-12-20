@@ -141,6 +141,7 @@ Tasks, notes, files and automation for a one-person business.
 - [Joplin](https://joplinapp.org) — Open-source notebook with end-to-end encrypted sync options. _Free: Free and open source; sync via your own cloud is free._
 - [Make](https://www.make.com) — Visual automation builder for connecting apps and APIs. _Free: Free plan: 1,000 operations per month._
 - [Notion](https://www.notion.com) — Notes, docs, wikis and simple databases in one workspace. _Free: Free plan for individuals, with unlimited pages._
+- [ReMynd](https://remyndai.com) — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. _Free: Free plan available._
 - [Todoist](https://todoist.com) — A tidy to-do list with priorities, labels and recurring tasks. _Free: Free plan: a limited number of active projects._
 - [Toggl Track](https://toggl.com/track/) — One-click time tracking for freelancers and small teams. _Free: Free plan for up to 5 users._
 - [Trello](https://trello.com) — Organise projects on drag-and-drop boards of lists and cards. _Free: Free plan: 10 boards per Workspace and unlimited cards._
