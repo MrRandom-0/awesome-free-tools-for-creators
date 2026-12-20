@@ -63,6 +63,7 @@ Record and edit podcasts, voiceovers and music.
 - [GarageBand](https://www.apple.com/mac/garageband/) — Apple's music studio for recording songs and podcasts on Mac and iOS. _Free: Free with Apple devices._
 - [LMMS](https://lmms.io) — Produce music with built-in instruments, samples and a piano roll. _Free: Free and open source._
 - [Ocenaudio](https://www.ocenaudio.com) — Fast, lightweight audio editor that is simpler than most full DAWs. _Free: Free to use._
+- [PitchShiftLab](https://pitchshiftlab.com/) — Change song pitch (±12 st, -31.77 ct 432 Hz), key, and tempo (0.5x–2.0x) locally in the browser with A/B loop and WAV/MP3 export. _Free: Free, no sign-up, no watermark, zero uploads._
 - [Waveform Free](https://www.tracktion.com/products/waveform-free) — A full digital audio workstation with no track-count restrictions. _Free: Free version: the complete DAW, no track limits._
 
 ## Design & Images
