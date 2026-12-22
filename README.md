@@ -2,7 +2,7 @@
 
 A curated list of genuinely free tools for people who make things — video, audio, design, writing, marketing and more. Every tool here has a usable free tier you can keep using. No trials that expire, no "free" plans that are just demos.
 
-[![Entries](https://img.shields.io/badge/tools-99-brightgreen)](tools.json) [![License: MIT](https://img.shields.io/badge/licence-MIT-yellow.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Entries](https://img.shields.io/badge/tools-100-brightgreen)](tools.json) [![License: MIT](https://img.shields.io/badge/licence-MIT-yellow.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **How this list stays honest**
 
@@ -13,7 +13,7 @@ A curated list of genuinely free tools for people who make things — video, aud
 
 **Browse it as a website:** [mrrandom-0.github.io/awesome-free-tools-for-creators](https://mrrandom-0.github.io/awesome-free-tools-for-creators/) — search, sort and filter the whole list live, star your favourites, and share a link to any view.
 
-**The companion website** — search, sort and filter all 99 tools live, with favourites saved on your device:
+**The companion website** — search, sort and filter all 100 tools live, with favourites saved on your device:
 
 ![Awesome Free Tools website — light theme](docs/screenshots/site-light.png)
 
@@ -24,7 +24,7 @@ A curated list of genuinely free tools for people who make things — video, aud
 - [Video & Animation](#video-animation) (12)
 - [Audio & Music](#audio-music) (8)
 - [Design & Images](#design-images) (12)
-- [Writing & Blogging](#writing-blogging) (10)
+- [Writing & Blogging](#writing-blogging) (11)
 - [SEO & Marketing](#seo-marketing) (12)
 - [Social Media](#social-media) (10)
 - [Productivity](#productivity) (12)
@@ -94,6 +94,7 @@ Draft, check and publish writing — from posts to full newsletters.
 - [LanguageTool](https://languagetool.org) — Grammar and style checker for more than 20 languages. _Free: Free plan: basic checking for shorter texts._
 - [LibreOffice](https://www.libreoffice.org) — Complete free office suite: documents, spreadsheets and presentations. _Free: Free and open source._
 - [Obsidian](https://obsidian.md) — Note-taking app that stores your writing as plain Markdown files on your device. _Free: Free for personal use._
+- [Quarry](https://thestoryshack.com/writer/novel-writing-software/) — Organise a novel by scene, check character notes while drafting and export the manuscript to Word. _Free: Free plan: Word export and up to 3 worlds with 2 books each. Chapters and other items share 15 slots across the account. Scenes within chapters use no extra slots.._
 - [StackEdit](https://stackedit.io) — Markdown editor in the browser with live preview and cloud sync. _Free: Free to use in the browser._
 - [Substack](https://substack.com) — Publish a newsletter and blog, with paid subscriptions built in. _Free: Free to publish; Substack takes a percentage only of paid subscriptions._
 

@@ -485,6 +485,18 @@
     ]
   },
   {
+    "name": "Quarry",
+    "url": "https://thestoryshack.com/writer/novel-writing-software/",
+    "description": "Organise a novel by scene, check character notes while drafting and export the manuscript to Word.",
+    "category": "writing",
+    "freeNote": "Free plan: Word export and up to 3 worlds with 2 books each. Chapters and other items share 15 slots across the account. Scenes within chapters use no extra slots.",
+    "tags": [
+      "fiction",
+      "novels",
+      "writing"
+    ]
+  },
+  {
     "name": "Google Search Console",
     "url": "https://search.google.com/search-console",
     "description": "See how your site performs in Google search and fix indexing problems.",
