@@ -617,6 +617,17 @@
     ]
   },
   {
+    "name": "Sofia",
+    "url": "https://www.sofia-post.com/en",
+    "description": "Publish social posts across networks from a calendar or a connected assistant.",
+    "category": "social",
+    "freeNote": "Free plan: 4 posts per network per month, no time limit",
+    "tags": [
+      "social-media",
+      "publishing"
+    ]
+  },
+  {
     "name": "Buffer",
     "url": "https://buffer.com",
     "description": "Plan and schedule posts across social networks from one queue.",
