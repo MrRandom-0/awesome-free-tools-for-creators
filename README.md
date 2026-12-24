@@ -2,7 +2,7 @@
 
 A curated list of genuinely free tools for people who make things — video, audio, design, writing, marketing and more. Every tool here has a usable free tier you can keep using. No trials that expire, no "free" plans that are just demos.
 
-[![Entries](https://img.shields.io/badge/tools-99-brightgreen)](tools.json) [![License: MIT](https://img.shields.io/badge/licence-MIT-yellow.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Entries](https://img.shields.io/badge/tools-100-brightgreen)](tools.json) [![License: MIT](https://img.shields.io/badge/licence-MIT-yellow.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **How this list stays honest**
 
@@ -13,7 +13,7 @@ A curated list of genuinely free tools for people who make things — video, aud
 
 **Browse it as a website:** [mrrandom-0.github.io/awesome-free-tools-for-creators](https://mrrandom-0.github.io/awesome-free-tools-for-creators/) — search, sort and filter the whole list live, star your favourites, and share a link to any view.
 
-**The companion website** — search, sort and filter all 99 tools live, with favourites saved on your device:
+**The companion website** — search, sort and filter all 100 tools live, with favourites saved on your device:
 
 ![Awesome Free Tools website — light theme](docs/screenshots/site-light.png)
 
@@ -26,7 +26,7 @@ A curated list of genuinely free tools for people who make things — video, aud
 - [Design & Images](#design-images) (12)
 - [Writing & Blogging](#writing-blogging) (10)
 - [SEO & Marketing](#seo-marketing) (12)
-- [Social Media](#social-media) (10)
+- [Social Media](#social-media) (11)
 - [Productivity](#productivity) (12)
 - [AI Tools](#ai-tools) (12)
 - [Learning](#learning) (11)
@@ -127,6 +127,7 @@ Schedule posts, read your numbers and keep every profile in one link.
 - [Metricool](https://metricool.com) — Schedule posts and check analytics for most major networks. _Free: Free plan: 1 brand with limited monthly posts._
 - [Pinterest Trends](https://trends.pinterest.com) — See what people are searching for and saving on Pinterest. _Free: Free to browse._
 - [Social Blade](https://socialblade.com) — Public follower and growth statistics for YouTube, TikTok, Instagram and more. _Free: Free stats lookups._
+- [Sofia](https://www.sofia-post.com/en) — Publish social posts across networks from a calendar or a connected assistant. _Free: Free plan: 4 posts per network per month, no time limit._
 - [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter) — Trending songs, hashtags and top ads on TikTok, straight from TikTok. _Free: Free to browse._
 
 ## Productivity
