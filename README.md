@@ -2,7 +2,7 @@
 
 A curated list of genuinely free tools for people who make things — video, audio, design, writing, marketing and more. Every tool here has a usable free tier you can keep using. No trials that expire, no "free" plans that are just demos.
 
-[![Entries](https://img.shields.io/badge/tools-99-brightgreen)](tools.json) [![License: MIT](https://img.shields.io/badge/licence-MIT-yellow.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Entries](https://img.shields.io/badge/tools-100-brightgreen)](tools.json) [![License: MIT](https://img.shields.io/badge/licence-MIT-yellow.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **How this list stays honest**
 
@@ -13,7 +13,7 @@ A curated list of genuinely free tools for people who make things — video, aud
 
 **Browse it as a website:** [mrrandom-0.github.io/awesome-free-tools-for-creators](https://mrrandom-0.github.io/awesome-free-tools-for-creators/) — search, sort and filter the whole list live, star your favourites, and share a link to any view.
 
-**The companion website** — search, sort and filter all 99 tools live, with favourites saved on your device:
+**The companion website** — search, sort and filter all 100 tools live, with favourites saved on your device:
 
 ![Awesome Free Tools website — light theme](docs/screenshots/site-light.png)
 
@@ -26,7 +26,7 @@ A curated list of genuinely free tools for people who make things — video, aud
 - [Design & Images](#design-images) (12)
 - [Writing & Blogging](#writing-blogging) (10)
 - [SEO & Marketing](#seo-marketing) (12)
-- [Social Media](#social-media) (10)
+- [Social Media](#social-media) (11)
 - [Productivity](#productivity) (12)
 - [AI Tools](#ai-tools) (12)
 - [Learning](#learning) (11)
@@ -121,6 +121,7 @@ Schedule posts, read your numbers and keep every profile in one link.
 - [Beacons](https://beacons.ai) — Link-in-bio pages with a shop, media kit and email signup. _Free: Free tier available._
 - [Buffer](https://buffer.com) — Plan and schedule posts across social networks from one queue. _Free: Free plan: 3 channels, 10 queued posts per channel._
 - [Carrd](https://carrd.com) — Build a simple one-page site for a profile, landing page or waitlist. _Free: Free plan: 3 sites on a Carrd subdomain._
+- [iStoryTracker](https://istorytracker.com) — Anonymous viewer for currently available public Instagram Stories, with no Instagram login. _Free: Free plan: one free Story search and one free Posts search per day, shown in full; downloads and more searches need a paid plan._
 - [Ko-fi](https://ko-fi.com) — Take tips, memberships and shop sales from your supporters. _Free: Free to start; no platform fee on tips._
 - [Linktree](https://linktr.ee) — One link that holds all of your profiles, videos and shops. _Free: Free plan: unlimited links with basic customisation._
 - [Meta Business Suite](https://business.facebook.com) — Schedule Facebook and Instagram posts and reply to messages in one inbox. _Free: Free with a Facebook account._
