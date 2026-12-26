@@ -512,6 +512,14 @@
     "tags": ["monetisation", "tips"]
   },
   {
+    "name": "iStoryTracker",
+    "url": "https://istorytracker.com",
+    "description": "Anonymous viewer for currently available public Instagram Stories, with no Instagram login.",
+    "category": "social",
+    "freeNote": "Free plan: one free Story search and one free Posts search per day, shown in full; downloads and more searches need a paid plan",
+    "tags": ["instagram", "stories"]
+  },
+  {
     "name": "Notion",
     "url": "https://www.notion.com",
     "description": "Notes, docs, wikis and simple databases in one workspace.",
