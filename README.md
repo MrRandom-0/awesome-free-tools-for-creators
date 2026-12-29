@@ -2,7 +2,7 @@
 
 A curated list of genuinely free tools for people who make things — video, audio, design, writing, marketing and more. Every tool here has a usable free tier you can keep using. No trials that expire, no "free" plans that are just demos.
 
-[![Entries](https://img.shields.io/badge/tools-99-brightgreen)](tools.json) [![License: MIT](https://img.shields.io/badge/licence-MIT-yellow.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Entries](https://img.shields.io/badge/tools-100-brightgreen)](tools.json) [![License: MIT](https://img.shields.io/badge/licence-MIT-yellow.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **How this list stays honest**
 
@@ -13,7 +13,7 @@ A curated list of genuinely free tools for people who make things — video, aud
 
 **Browse it as a website:** [mrrandom-0.github.io/awesome-free-tools-for-creators](https://mrrandom-0.github.io/awesome-free-tools-for-creators/) — search, sort and filter the whole list live, star your favourites, and share a link to any view.
 
-**The companion website** — search, sort and filter all 99 tools live, with favourites saved on your device:
+**The companion website** — search, sort and filter all 100 tools live, with favourites saved on your device:
 
 ![Awesome Free Tools website — light theme](docs/screenshots/site-light.png)
 
@@ -29,7 +29,7 @@ A curated list of genuinely free tools for people who make things — video, aud
 - [Social Media](#social-media) (10)
 - [Productivity](#productivity) (12)
 - [AI Tools](#ai-tools) (12)
-- [Learning](#learning) (11)
+- [Learning](#learning) (12)
 - [Suggest a tool](#suggest-a-tool)
 - [Curation rules](#curation-rules)
 - [Contributing](#contributing)
@@ -174,6 +174,7 @@ Free courses, libraries and practice to learn the skills behind the tools.
 - [freeCodeCamp](https://www.freecodecamp.org) — Learn to code with free courses, projects and certifications. _Free: Completely free._
 - [HubSpot Academy](https://academy.hubspot.com) — Free courses and certificates in marketing, sales and social media. _Free: Completely free._
 - [Internet Archive](https://archive.org) — A huge free library of books, films, music and archived web pages. _Free: Free to use._
+- [JLPT Read](https://jlptread.com/words/furigana) — Ad-free Japanese graded reading (JLPT N5–N1) and six no-login web study tools: furigana converter, printable PDF kana/kanji worksheets, typing practice, and KanjiVG stroke order. _Free: All 6 web study tools and guest reading are free with no login; free accounts include 5 stories/day and Word Book review (optional Pro for unlimited reading/audio).._
 - [Khan Academy](https://www.khanacademy.org) — Lessons and practice in maths, science, computing and more. _Free: Completely free._
 - [MIT OpenCourseWare](https://ocw.mit.edu) — Real MIT course materials — lectures, notes and assignments. _Free: Completely free._
 - [Project Gutenberg](https://www.gutenberg.org) — Tens of thousands of free ebooks, mostly classics whose copyright has expired. _Free: Completely free._
