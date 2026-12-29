@@ -1107,5 +1107,18 @@
       "ebooks",
       "reading"
     ]
+  },
+  {
+    "name": "JLPT Read",
+    "url": "https://jlptread.com/words/furigana",
+    "description": "Ad-free Japanese graded reading (JLPT N5–N1) and six no-login web study tools: furigana converter, printable PDF kana/kanji worksheets, typing practice, and KanjiVG stroke order.",
+    "category": "learning",
+    "freeNote": "All 6 web study tools and guest reading are free with no login; free accounts include 5 stories/day and Word Book review (optional Pro for unlimited reading/audio).",
+    "tags": [
+      "languages",
+      "japanese",
+      "reading",
+      "worksheets"
+    ]
   }
 ]
